@@ -12,7 +12,7 @@
 - Rodent Research-1 (RR1) NASA Validation Flight: Mouse soleus muscle transcriptomic and epigenomic data. NASA Open Science Data Repository (OSD-104); no DOI registered. https://osdr.nasa.gov/bio/repo/data/studies/OSD-104
 - Galazka J, Globus R (2017). Rodent Research-1 (RR1) NASA Validation Flight: Mouse tibialis anterior muscle transcriptomic, proteomic, and epigenomic data. NASA Open Science Data Repository (OSD-105), version 8. https://doi.org/10.26030/xgw6-6t64
 - Mata-Greenwood E, Mao X, Wang C (2021). Illumina NGS RNA-seq and RRBS Sequencing on Spaceflight Mouse Retina. NASA Open Science Data Repository (OSD-397), version 4. https://doi.org/10.26030/jgp8-e115
-- Galazka JM, Degoricija L, Lai Polo SH, Saravia-Butler AM, Degoricija L, Boyko V, et al. (2021). Transcriptional profiling of the right gastrocnemius muscle from mice flown on the RR-1 mission. NASA Open Science Data Repository (OSD-419), version 5. https://doi.org/10.26030/8m9q-8z50
+- Galazka JM, Degoricija L, Lai Polo SH, Saravia-Butler AM, Boyko V, et al. (2021). Transcriptional profiling of the right gastrocnemius muscle from mice flown on the RR-1 mission. NASA Open Science Data Repository (OSD-419), version 5. https://doi.org/10.26030/8m9q-8z50
 ## Confirmatory: RR-3
 
 - Globus R, Galazka J, Smith R, Cramer M (2017). Rodent Research-3-CASIS: Mouse liver transcriptomic, proteomic, epigenomic and histology data. NASA Open Science Data Repository (OSD-137), version 10. https://doi.org/10.26030/9k6w-4c28
@@ -20,7 +20,7 @@
 - Globus R, Galazka J, Smith R, Cramer M (2018). Rodent Research-3-CASIS: Mouse eye transcriptomic and proteomic data. NASA Open Science Data Repository (OSD-162), version 8. https://doi.org/10.26030/pys4-6t29
 - Globus R, Galazka J, Smith R, Cramer M (2018). Rodent Research-3-CASIS: Mouse kidney transcriptomic, proteomic, and epigenomic data. NASA Open Science Data Repository (OSD-163), version 11. https://doi.org/10.26030/q8vt-7p92
 - Globus R, Smith R, Cramer M, Galazka J (2018). Rodent Research-3-CASIS: Mouse retina transcriptomic data. NASA Open Science Data Repository (OSD-194), version 12. https://doi.org/10.26030/pev7-5695
-- Lai Polo SH, Saravia-Butler AM, Fogle HW, Andrusivova Z, Andrusivova Z, Boyko V, et al. (2020). Bulk and spatially resolved transcriptional analysis of hearts from mice flown on the RR-3. NASA Open Science Data Repository (OSD-270), version 7. https://doi.org/10.26030/09s2-9x11
+- Lai Polo SH, Saravia-Butler AM, Fogle HW, Andrusivova Z, Boyko V, et al. (2020). Bulk and spatially resolved transcriptional analysis of hearts from mice flown on the RR-3. NASA Open Science Data Repository (OSD-270), version 7. https://doi.org/10.26030/09s2-9x11
 - Galazka JM, Giacomello S, Lai Polo SH, Peach K, Andrusivova Z, Saravia-Butler AM, et al. (2021). Multi-modal transcriptional and chromatin accessibility analysis of brains from mice flown on the RR-3 mission. NASA Open Science Data Repository (OSD-352), version 9. https://doi.org/10.26030/jm59-zy54
 ## Confirmatory: RR-10
 

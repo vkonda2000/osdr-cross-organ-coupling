@@ -4,7 +4,7 @@ This repository holds the code and the full audit trail for a pre-registered tes
 
 - **Pre-registration:** OSF, [doi:10.17605/OSF.IO/684TA](https://doi.org/10.17605/OSF.IO/684TA). Public, registered 14 Dec 2026. The registered text is [OSF_REGISTRATION_v2_1.md](OSF_REGISTRATION_v2_1.md).
 - **Author:** Vijaya K Konda, Independent Researcher, [ORCID 0009-0008-0930-9967](https://orcid.org/0009-0008-0930-9967).
-- **Context:** submitted to the NASA OSDR "Data to Discovery" challenge (DrivenData), Precision Health track.
+- **Context:** prepared for the NASA OSDR "Data to Discovery" challenge (DrivenData), Precision Health track.
 
 ## Question
 
@@ -12,7 +12,7 @@ When a mouse flies in space, each organ changes its gene expression. If an anima
 
 - **Score.** For every animal and organ we compute a leave-one-animal-out flight-response score.
 - **Coupling.** Same-animal agreement across organs is measured with ICC(1).
-- **Flight specificity.** ΔICC is the flight ICC minus the habitat-matched ground-control ICC.
+- **Flight specificity.** ΔICC is the flight ICC minus the primary ground-control ICC.
 
 ## Registered result: outcome H2
 
@@ -33,7 +33,7 @@ The pooled flight ICC was below the pre-specified critical value c = 0.034. Cros
 
 ![Forest plot](figures/forest_primary.png)
 
-**Design deliverable.** The table in [DESIGN_TABLE.md](DESIGN_TABLE.md) gives the n × k design needed to detect a flight-specific ΔICC of 0.20 at 80% power: about 32–48 animals per group with 7 organs per animal, or about 70–90 with 4. Today's public cohorts have 4–6 animals per group.
+**Design deliverable.** The table in [DESIGN_TABLE.md](DESIGN_TABLE.md) gives the n × k design needed to detect a flight-specific ΔICC of 0.20–0.25 at 80% power: 23–48 animals per group with 7 organs per animal, or 17–37 with 10 (control ICC 0 to 0.12). The confirmatory cohorts have 4–6 complete animals per group.
 
 Details: [PRIMARY_RESULT.md](PRIMARY_RESULT.md).
 
