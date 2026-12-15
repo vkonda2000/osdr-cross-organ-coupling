@@ -1,0 +1,196 @@
+[base] FLT: n=9 blocks=6 ICC=0.985 p=0.0020
+[base] GC: n=9 at m=9: ICC flight=0.985 GC=-0.012; diff ~90% CI [0.866,1.167] (floored-control CI [0.866,0.993], log only)
+[base] VIV: n=9 at m=9: ICC flight=0.985 VIV=-0.045; diff ~90% CI [0.823,1.156] (floored-control CI [0.823,0.993], log only)
+[base] random-axis ICC mean=-0.000 q95=0.138
+[adj_weight] FLT: n=9 blocks=6 ICC=0.982 p=0.0020
+[adj_weight] GC: n=9 at m=9: ICC flight=0.982 GC=0.075; diff ~90% CI [0.763,1.072] (floored-control CI [0.763,0.990], log only)
+[adj_weight] VIV: n=9 at m=9: ICC flight=0.982 VIV=-0.047; diff ~90% CI [0.832,1.167] (floored-control CI [0.832,0.993], log only)
+[adj_weight] random-axis ICC mean=0.037 q95=0.201
+[adj_rin] FLT: n=9 blocks=6 ICC=0.940 p=0.0020
+[adj_rin] GC: n=9 at m=9: ICC flight=0.940 GC=0.068; diff ~90% CI [0.723,1.025] (floored-control CI [0.720,0.963], log only)
+[adj_rin] VIV: n=9 at m=9: ICC flight=0.940 VIV=-0.006; diff ~90% CI [0.705,1.056] (floored-control CI [0.703,0.973], log only)
+[adj_rin] random-axis ICC mean=0.028 q95=0.190
+[adj_batch] NO COVARIATE AVAILABLE in any block
+[adj_ieg] NO COVARIATE AVAILABLE in any block
+[adj_clock] NO COVARIATE AVAILABLE in any block
+[adj_ieg_clock] NO COVARIATE AVAILABLE in any block
+[adj_qc1] NO COVARIATE AVAILABLE in any block
+[adj_qc2] NO COVARIATE AVAILABLE in any block
+[adj_genpc1] FLT: n=9 blocks=6 ICC=0.767 p=0.0020
+[adj_genpc1] GC: n=9 at m=9: ICC flight=0.767 GC=-0.016; diff ~90% CI [0.490,1.020] (floored-control CI [0.472,0.895], log only)
+[adj_genpc1] VIV: n=9 at m=9: ICC flight=0.767 VIV=-0.030; diff ~90% CI [0.461,1.010] (floored-control CI [0.440,0.910], log only)
+[adj_genpc1] random-axis ICC mean=0.035 q95=0.203
+[adj_all] FLT: n=9 blocks=6 ICC=0.904 p=0.0020
+[adj_all] GC: n=9 at m=9: ICC flight=0.904 GC=0.178; diff ~90% CI [0.486,0.969] (floored-control CI [0.486,0.927], log only)
+[adj_all] VIV: n=9 at m=9: ICC flight=0.904 VIV=0.059; diff ~90% CI [0.565,0.981] (floored-control CI [0.565,0.942], log only)
+[adj_all] random-axis ICC mean=0.011 q95=0.150
+[adj_weight] permutation-calibration percentile=0.150
+[adj_rin] permutation-calibration percentile=0.905
+[adj_all] permutation-calibration percentile=0.760
+[base] verdict PASS retained=1.00 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True}
+[adj_weight] verdict PASS retained=1.00 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_rin] verdict PASS retained=0.95 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_batch] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg] verdict N/A retained=nan {'no_covariate': True}
+[adj_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc1] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc2] verdict N/A retained=nan {'no_covariate': True}
+[adj_genpc1] verdict PASS retained=0.78 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'survives_generic(one-way)': True}
+[adj_all] verdict PASS retained=0.92 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[genpc1_diag] LVR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.023
+[genpc1_diag] LNG: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.030
+[genpc1_diag] SPL: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.063
+[genpc1_diag] ADR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.033
+[genpc1_diag] KDN: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.015
+[genpc1_diag] TMS: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.015
+[genpc1_diag] FLT: cross-organ mean r^2 of generic PC1=0.163 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] GC: cross-organ mean r^2 of generic PC1=0.108 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] VIV: cross-organ mean r^2 of generic PC1=0.080 n=9 blocks=6 (null ~0.125)
+[base] FLT: n=9 blocks=6 ICC=0.225 p=0.0419
+[base] GC: n=9 at m=9: ICC flight=0.225 GC=-0.060; diff ~90% CI [-0.020,0.632] (floored-control CI [-0.056,0.551], log only)
+[base] VIV: n=9 at m=9: ICC flight=0.225 VIV=-0.089; diff ~90% CI [0.028,0.650] (floored-control CI [-0.048,0.553], log only)
+[base] random-axis ICC mean=0.033 q95=0.209
+[adj_weight] FLT: n=9 blocks=6 ICC=0.118 p=0.1557
+[adj_weight] GC: n=9 at m=9: ICC flight=0.118 GC=-0.099; diff ~90% CI [-0.018,0.353] (floored-control CI [-0.092,0.227], log only)
+[adj_weight] VIV: n=9 at m=9: ICC flight=0.118 VIV=-0.091; diff ~90% CI [-0.007,0.325] (floored-control CI [-0.069,0.226], log only)
+[adj_weight] random-axis ICC mean=0.019 q95=0.242
+[adj_rin] FLT: n=9 blocks=6 ICC=0.232 p=0.0279
+[adj_rin] GC: n=9 at m=9: ICC flight=0.232 GC=0.022; diff ~90% CI [-0.069,0.548] (floored-control CI [-0.075,0.511], log only)
+[adj_rin] VIV: n=9 at m=9: ICC flight=0.232 VIV=-0.117; diff ~90% CI [0.091,0.636] (floored-control CI [-0.009,0.520], log only)
+[adj_rin] random-axis ICC mean=0.022 q95=0.196
+[adj_batch] NO COVARIATE AVAILABLE in any block
+[adj_ieg] NO COVARIATE AVAILABLE in any block
+[adj_clock] NO COVARIATE AVAILABLE in any block
+[adj_ieg_clock] NO COVARIATE AVAILABLE in any block
+[adj_qc1] NO COVARIATE AVAILABLE in any block
+[adj_qc2] NO COVARIATE AVAILABLE in any block
+[adj_genpc1] FLT: n=9 blocks=6 ICC=0.090 p=0.2056
+[adj_genpc1] GC: n=9 at m=9: ICC flight=0.090 GC=-0.066; diff ~90% CI [-0.043,0.402] (floored-control CI [-0.103,0.313], log only)
+[adj_genpc1] VIV: n=9 at m=9: ICC flight=0.090 VIV=-0.093; diff ~90% CI [-0.054,0.408] (floored-control CI [-0.105,0.313], log only)
+[adj_genpc1] random-axis ICC mean=0.009 q95=0.171
+[adj_all] FLT: n=9 blocks=6 ICC=0.067 p=0.2854
+[adj_all] GC: n=9 at m=9: ICC flight=0.067 GC=-0.007; diff ~90% CI [-0.105,0.254] (floored-control CI [-0.127,0.159], log only)
+[adj_all] VIV: n=9 at m=9: ICC flight=0.067 VIV=-0.064; diff ~90% CI [-0.072,0.243] (floored-control CI [-0.113,0.168], log only)
+[adj_all] random-axis ICC mean=0.008 q95=0.208
+[adj_weight] permutation-calibration percentile=0.110
+[adj_rin] permutation-calibration percentile=0.760
+[adj_all] permutation-calibration percentile=0.135
+[base] verdict WEAK retained=1.00 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True}
+[adj_weight] verdict FAIL retained=0.52 {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': True, 'diffCI>0 vs VIV': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_rin] verdict WEAK retained=1.03 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_batch] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg] verdict N/A retained=nan {'no_covariate': True}
+[adj_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc1] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc2] verdict N/A retained=nan {'no_covariate': True}
+[adj_genpc1] verdict FAIL retained=0.40 {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': True, 'diffCI>0 vs VIV': False, 'flight>random_q95': False, 'survives_generic(one-way)': False}
+[adj_all] verdict FAIL retained=0.30 {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': True, 'diffCI>0 vs VIV': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[genpc1_diag] LVR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.026
+[genpc1_diag] LNG: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.004
+[genpc1_diag] SPL: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.011
+[genpc1_diag] ADR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.003
+[genpc1_diag] KDN: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.145
+[genpc1_diag] TMS: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.019
+[genpc1_diag] FLT: cross-organ mean r^2 of generic PC1=0.079 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] GC: cross-organ mean r^2 of generic PC1=0.125 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] VIV: cross-organ mean r^2 of generic PC1=0.149 n=9 blocks=6 (null ~0.125)
+[base] FLT: n=9 blocks=6 ICC=0.970 p=0.0020
+[base] GC: n=9 at m=9: ICC flight=0.970 GC=0.135; diff ~90% CI [0.588,1.106] (floored-control CI [0.588,0.982], log only)
+[base] VIV: n=9 at m=9: ICC flight=0.970 VIV=-0.039; diff ~90% CI [0.909,1.150] (floored-control CI [0.907,0.986], log only)
+[base] random-axis ICC mean=0.027 q95=0.134
+[adj_weight] FLT: n=9 blocks=6 ICC=0.033 p=0.4251
+[adj_weight] GC: n=9 at m=9: ICC flight=0.033 GC=0.140; diff ~90% CI [-0.412,0.216] (floored-control CI [-0.412,0.119], log only)
+[adj_weight] VIV: n=9 at m=9: ICC flight=0.033 VIV=-0.069; diff ~90% CI [-0.026,0.289] (floored-control CI [-0.097,0.182], log only)
+[adj_weight] random-axis ICC mean=0.009 q95=0.148
+[adj_rin] FLT: n=9 blocks=6 ICC=0.740 p=0.0020
+[adj_rin] GC: n=9 at m=9: ICC flight=0.740 GC=0.166; diff ~90% CI [0.204,0.912] (floored-control CI [0.203,0.829], log only)
+[adj_rin] VIV: n=9 at m=9: ICC flight=0.740 VIV=-0.013; diff ~90% CI [0.538,0.967] (floored-control CI [0.514,0.862], log only)
+[adj_rin] random-axis ICC mean=0.038 q95=0.202
+[adj_batch] NO COVARIATE AVAILABLE in any block
+[adj_ieg] NO COVARIATE AVAILABLE in any block
+[adj_clock] NO COVARIATE AVAILABLE in any block
+[adj_ieg_clock] NO COVARIATE AVAILABLE in any block
+[adj_qc1] NO COVARIATE AVAILABLE in any block
+[adj_qc2] NO COVARIATE AVAILABLE in any block
+[adj_genpc1] FLT: n=9 blocks=6 ICC=0.655 p=0.0020
+[adj_genpc1] GC: n=9 at m=9: ICC flight=0.655 GC=0.098; diff ~90% CI [0.256,0.859] (floored-control CI [0.254,0.728], log only)
+[adj_genpc1] VIV: n=9 at m=9: ICC flight=0.655 VIV=-0.051; diff ~90% CI [0.504,0.876] (floored-control CI [0.464,0.773], log only)
+[adj_genpc1] random-axis ICC mean=0.004 q95=0.099
+[adj_all] FLT: n=9 blocks=6 ICC=0.028 p=0.4072
+[adj_all] GC: n=9 at m=9: ICC flight=0.028 GC=0.058; diff ~90% CI [-0.353,0.238] (floored-control CI [-0.353,0.142], log only)
+[adj_all] VIV: n=9 at m=9: ICC flight=0.028 VIV=-0.011; diff ~90% CI [-0.147,0.227] (floored-control CI [-0.159,0.181], log only)
+[adj_all] random-axis ICC mean=0.035 q95=0.278
+[adj_weight] permutation-calibration percentile=0.000
+[adj_rin] permutation-calibration percentile=0.050
+[adj_all] permutation-calibration percentile=0.000
+[base] verdict PASS retained=1.00 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True}
+[adj_weight] verdict FAIL retained=0.03 {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>VIV': True, 'diffCI>0 vs VIV': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': True, 'material_confound(beyond_chance&retained<75%)': True}
+[adj_rin] verdict PASS retained=0.76 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_batch] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg] verdict N/A retained=nan {'no_covariate': True}
+[adj_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc1] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc2] verdict N/A retained=nan {'no_covariate': True}
+[adj_genpc1] verdict PASS retained=0.67 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'survives_generic(one-way)': True}
+[adj_all] verdict FAIL retained=0.03 {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>VIV': True, 'diffCI>0 vs VIV': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': True, 'material_confound(beyond_chance&retained<75%)': True}
+[genpc1_diag] LVR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.022
+[genpc1_diag] LNG: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.054
+[genpc1_diag] SPL: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.025
+[genpc1_diag] ADR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.022
+[genpc1_diag] KDN: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.041
+[genpc1_diag] TMS: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.004
+[genpc1_diag] FLT: cross-organ mean r^2 of generic PC1=0.125 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] GC: cross-organ mean r^2 of generic PC1=0.115 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] VIV: cross-organ mean r^2 of generic PC1=0.116 n=9 blocks=6 (null ~0.125)
+[base] FLT: n=9 blocks=6 ICC=0.597 p=0.0020
+[base] GC: n=9 at m=9: ICC flight=0.597 GC=-0.046; diff ~90% CI [0.390,0.835] (floored-control CI [0.364,0.757], log only)
+[base] VIV: n=9 at m=9: ICC flight=0.597 VIV=0.170; diff ~90% CI [0.145,0.713] (floored-control CI [0.143,0.683], log only)
+[base] random-axis ICC mean=0.040 q95=0.254
+[adj_weight] FLT: n=9 blocks=6 ICC=0.670 p=0.0020
+[adj_weight] GC: n=9 at m=9: ICC flight=0.670 GC=-0.139; diff ~90% CI [0.576,0.935] (floored-control CI [0.471,0.794], log only)
+[adj_weight] VIV: n=9 at m=9: ICC flight=0.670 VIV=0.180; diff ~90% CI [0.177,0.781] (floored-control CI [0.173,0.727], log only)
+[adj_weight] random-axis ICC mean=-0.017 q95=0.102
+[adj_rin] FLT: n=9 blocks=6 ICC=0.573 p=0.0020
+[adj_rin] GC: n=9 at m=9: ICC flight=0.573 GC=-0.050; diff ~90% CI [0.316,0.818] (floored-control CI [0.273,0.738], log only)
+[adj_rin] VIV: n=9 at m=9: ICC flight=0.573 VIV=0.167; diff ~90% CI [0.028,0.684] (floored-control CI [0.023,0.662], log only)
+[adj_rin] random-axis ICC mean=0.029 q95=0.181
+[adj_batch] NO COVARIATE AVAILABLE in any block
+[adj_ieg] NO COVARIATE AVAILABLE in any block
+[adj_clock] NO COVARIATE AVAILABLE in any block
+[adj_ieg_clock] NO COVARIATE AVAILABLE in any block
+[adj_qc1] NO COVARIATE AVAILABLE in any block
+[adj_qc2] NO COVARIATE AVAILABLE in any block
+[adj_genpc1] FLT: n=9 blocks=6 ICC=-0.005 p=0.5549
+[adj_genpc1] GC: n=9 at m=9: ICC flight=-0.005 GC=-0.006; diff ~90% CI [-0.225,0.138] (floored-control CI [-0.225,0.064], log only)
+[adj_genpc1] VIV: n=9 at m=9: ICC flight=-0.005 VIV=0.102; diff ~90% CI [-0.313,0.088] (floored-control CI [-0.313,0.042], log only)
+[adj_genpc1] random-axis ICC mean=-0.022 q95=0.065
+[adj_all] FLT: n=9 blocks=6 ICC=0.628 p=0.0020
+[adj_all] GC: n=9 at m=9: ICC flight=0.628 GC=-0.135; diff ~90% CI [0.465,0.918] (floored-control CI [0.357,0.777], log only)
+[adj_all] VIV: n=9 at m=9: ICC flight=0.628 VIV=0.099; diff ~90% CI [0.164,0.771] (floored-control CI [0.152,0.722], log only)
+[adj_all] random-axis ICC mean=0.016 q95=0.252
+[adj_weight] permutation-calibration percentile=0.950
+[adj_rin] permutation-calibration percentile=0.735
+[adj_all] permutation-calibration percentile=0.910
+[base] verdict PASS retained=1.00 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True}
+[adj_weight] verdict PASS retained=1.12 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_rin] verdict PASS retained=0.96 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_batch] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg] verdict N/A retained=nan {'no_covariate': True}
+[adj_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg_clock] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc1] verdict N/A retained=nan {'no_covariate': True}
+[adj_qc2] verdict N/A retained=nan {'no_covariate': True}
+[adj_genpc1] verdict FAIL retained=-0.01 {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': False, 'diffCI>0 vs VIV': False, 'flight>random_q95': False, 'survives_generic(one-way)': False}
+[adj_all] verdict PASS retained=1.05 {'flight_perm_p<0.05': True, 'flight>GC': True, 'diffCI>0 vs GC': True, 'flight>VIV': True, 'diffCI>0 vs VIV': True, 'flight>random_q95': True, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[genpc1_diag] LVR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.362
+[genpc1_diag] LNG: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.324
+[genpc1_diag] SPL: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.328
+[genpc1_diag] ADR: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.330
+[genpc1_diag] KDN: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.325
+[genpc1_diag] TMS: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.326
+[genpc1_diag] FLT: cross-organ mean r^2 of generic PC1=0.992 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] GC: cross-organ mean r^2 of generic PC1=0.133 n=9 blocks=6 (null ~0.125)
+[genpc1_diag] VIV: cross-organ mean r^2 of generic PC1=0.086 n=9 blocks=6 (null ~0.125)

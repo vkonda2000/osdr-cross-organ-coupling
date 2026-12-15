@@ -1,0 +1,47 @@
+== merge-aware block_matrix reproduces v6 under the v6 MUSCLES map
+  [ok] 20 random designs, both groups: identical matrices
+== mapper
+  [ok] RR-1 liver carcass kept
+  [ok] RR-1 liver upon-euthanasia dropped
+  [ok] pool dropped
+  [ok] basal control not in FLT/GC set
+  [ok] MHU-3 KO kept
+  [ok] MHU-3 WT dropped
+  [ok] RR-10 p21-null dropped
+  [ok] RR-10 WT kept (characteristics column)
+== overlap rule on the RR-3 animal table (from ELIGIBILITY_METADATA.md)
+  [ok] RR-3 -> (['EYE', 'KIDNEY', 'LIVER'], 5, 4)
+  [ok] RR-3 ineligible at floor 5
+== RSEM loader path on a fake OSD (temp DATA dir): load_cohort + map_osdr + merge
+  [ok] two tissue keys, 5+5 animals each, pool excluded
+  [ok] merge map sends both to EYE
+  [ok] miRNA normaliser = v6 load_cohort normalisation
+== §6 loader fix: '_totRNA' header tag (OSD-462 naming) maps to the untagged sample name
+  [ok] header_alias
+  [ok] tagged headers: 10/10 matched via tag, 0 unmatched, 10 kept (10/0/10)
+  [ok] load_cohort reads tagged headers: 5 FLT + 5 GC animals
+  [ok] techrep headers map to their own rows; F0 = one animal from 3 averaged columns; 5 FLT + 5 GC
+  [ok] alias skipped when the tagged name already exists (real row kept, not overwritten)
+== §6 loader fix 2: empty library batch (multi-assay metadata) -> 'NA', no crash
+  [ok] load_cohort runs; empty batch -> 'NA' (3 animals), recorded batch kept (7 animals)
+  [ok] untagged OSDs unchanged: original rows and names intact
+== miRNA series-matrix parser and strata (fake GEO files)
+  [ok] parser: 12 samples, keys FL-TERM-3months-0
+  [ok] strata from library-name headers
+== pooled tests on block-level synthetic data (quick: 300 reps, 500 perms)
+  [ok] flight test size under null = 0.067 (<= 0.08)
+  [ok] Delta test size under equal coupling 0.4 = 0.050 (<= 0.08; block level only, see ocsim.py)
+  [info] flight test power at block-score ICC 0.3 = 0.82
+  [info] weight shares at rho_w=0.30: RR-1 0.27/0.24, RR-3 0.15/0.12, RR-10 WT 0.15/0.17, MHU-3 Nrf2KO 0.43/0.47
+  [ok] H2 critical value at the §3.1 design, Step-1 seed and nsim = 0.0342 (registered 0.0342)
+== NaN guard: a non-finite block matrix stops the run (v2 bug: NaN was read as H1a)
+  [ok] PoolCohort raises NonFinite on NaN input
+== merged blocks with the REAL missing-member patterns (public metadata; random scores)
+  [ok] 200 null replicates on real memberships: all statistics finite
+  [ok] null H1 rate on real memberships = 0.065 (<= 0.09)
+== Step-1 critical values and Step-2 report on synthetic cohorts (real memberships; quick counts)
+  [ok] critical values for 7 pools (primary, independent, 4 leave-outs incl. without KO, equal weights)
+  [ok] step2_report ran: outcome H3, 15 log lines, dependence line present
+== guard
+  [ok] --doi pattern rejects empty
+SELFTEST PASSED

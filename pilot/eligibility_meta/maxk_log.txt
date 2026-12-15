@@ -1,0 +1,22 @@
+
+##### merged
+  RR-1          floor 5: k=4 ['ADRENAL', 'EYE', 'KIDNEY', 'MUSCLE'] complete 6/5 w=60 wd=48
+  RR-1          floor 4: k=4 ['ADRENAL', 'EYE', 'KIDNEY', 'MUSCLE'] complete 6/5 w=60 wd=48
+  RR-3          floor 5: none
+  RR-3          floor 4: k=3 ['EYE', 'KIDNEY', 'LIVER'] complete 5/4 w=24 wd=18
+  RR-10 WT      floor 5: k=3 ['BRAIN', 'KIDNEY', 'LUNG'] complete 5/5 w=24 wd=24
+  RR-10 WT      floor 4: k=3 ['BRAIN', 'KIDNEY', 'LUNG'] complete 5/5 w=24 wd=24
+  MHU-3 Nrf2KO  floor 5: k=7 ['BROWN ADIPOSE TISSUE', 'CEREBRUM', 'LIVER', 'SPLEEN', 'TEMPORAL BONE', 'THYMUS', 'WHITE ADIPOSE TISSUE'] complete 6/6 w=210 wd=210
+  MHU-3 Nrf2KO  floor 4: k=7 ['BROWN ADIPOSE TISSUE', 'CEREBRUM', 'LIVER', 'SPLEEN', 'TEMPORAL BONE', 'THYMUS', 'WHITE ADIPOSE TISSUE'] complete 6/6 w=210 wd=210
+
+##### eye_split
+  RR-1          floor 5: k=5 ['ADRENAL', 'EYE', 'KIDNEY', 'MUSCLE', 'RETINA'] complete 5/5 w=80 wd=80
+  RR-1          floor 4: k=5 ['ADRENAL', 'EYE', 'KIDNEY', 'MUSCLE', 'RETINA'] complete 5/5 w=80 wd=80
+  RR-3          floor 5: none
+  RR-3          floor 4: none
+  RR-10 WT      floor 5: k=3 ['BRAIN', 'KIDNEY', 'LUNG'] complete 5/5 w=24 wd=24
+  RR-10 WT      floor 4: k=3 ['BRAIN', 'KIDNEY', 'LUNG'] complete 5/5 w=24 wd=24
+  MHU-3 Nrf2KO  floor 5: k=7 ['BROWN ADIPOSE TISSUE', 'CEREBRUM', 'LIVER', 'SPLEEN', 'TEMPORAL BONE', 'THYMUS', 'WHITE ADIPOSE TISSUE'] complete 6/6 w=210 wd=210
+  MHU-3 Nrf2KO  floor 4: k=7 ['BROWN ADIPOSE TISSUE', 'CEREBRUM', 'LIVER', 'SPLEEN', 'TEMPORAL BONE', 'THYMUS', 'WHITE ADIPOSE TISSUE'] complete 6/6 w=210 wd=210
+flight {'RR-1': 0.204, 'RR-3': 0.0, 'RR-10 WT': 0.082, 'MHU-3 Nrf2KO': 0.714}
+delta {'RR-1': 0.17, 'RR-3': 0.0, 'RR-10 WT': 0.085, 'MHU-3 Nrf2KO': 0.745}

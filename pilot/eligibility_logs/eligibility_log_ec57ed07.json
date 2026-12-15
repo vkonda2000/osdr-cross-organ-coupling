@@ -1,0 +1,452 @@
+{
+ "doi": "10.17605/OSF.IO/684TA",
+ "created": "2026-12-14T19:38:03",
+ "v6_sha256": "a54e6ffa8b6ce56b6d830679214f17806e3276bd7fa2139339814caca06f3164",
+ "confirm_sha256": "ec57ed07874c89ec6c70c2d72f2a28ffe427d25b1252ccb87636aa1ab5103f57",
+ "floor": 4,
+ "rho_weights": 0.3,
+ "cohorts": {
+  "RR-1": {
+   "eligible": true,
+   "blocks": [
+    "ADRENAL",
+    "EYE",
+    "KIDNEY",
+    "MUSCLE"
+   ],
+   "nF": 6,
+   "nC": 5,
+   "animals_FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "animals_GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37"
+   ],
+   "wF": 16.959692464243318,
+   "wD": 13.567753971394655,
+   "kept_tissues": [
+    "OSD-100",
+    "OSD-101",
+    "OSD-102",
+    "OSD-103",
+    "OSD-104",
+    "OSD-105",
+    "OSD-397",
+    "OSD-419",
+    "OSD-98",
+    "OSD-99"
+   ],
+   "merge": {
+    "OSD-100": "EYE",
+    "OSD-101": "MUSCLE",
+    "OSD-102": "KIDNEY",
+    "OSD-103": "MUSCLE",
+    "OSD-104": "MUSCLE",
+    "OSD-105": "MUSCLE",
+    "OSD-397": "EYE",
+    "OSD-419": "MUSCLE",
+    "OSD-48": "LIVER",
+    "OSD-98": "ADRENAL",
+    "OSD-99": "MUSCLE"
+   },
+   "files": {
+    "48": {
+     "file": "GLDS-48_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "bdbde02aeee1df3b2d211f5bdfe3e3f21a46be959251a9f630a92da6fabdf99f",
+     "n_columns": 14,
+     "n_matched_metadata": 14,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 10
+    },
+    "98": {
+     "file": "GLDS-98_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "e1b96a22c862ef26c3915b520b690ecdd2a9c061bf814b6f3d020b2be61d86af",
+     "n_columns": 11,
+     "n_matched_metadata": 11,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 11
+    },
+    "99": {
+     "file": "GLDS-99_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "59566dcda051832c7be00ed0cef82ce7e89a825b58667ca787b34a8799dfde10",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "100": {
+     "file": "GLDS-100_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "792d832474f815b344cda99106ef9cf05ea07f95be95c4d60f6fa643ad7ca83a",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "101": {
+     "file": "GLDS-101_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "a2ee09358416b646581a798a138b5c2b6a6f930a5b4f6cd48404a225964a6239",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "102": {
+     "file": "GLDS-102_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "eb09dbba27114e634b0232180ca8c1b701fe66bcfb39f6cab4cb8e1d50ffd6ca",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "103": {
+     "file": "GLDS-103_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "25ddc4db158a4aa90b8899e763cbdf8686ee714681e3389cffc3f31e8368bd79",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "104": {
+     "file": "GLDS-104_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "181c7dfb58e0c17728c3722abb92c9453c1d4296e65d063f3d75f7b11bad02b7",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "105": {
+     "file": "GLDS-105_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "cdaf56ad10078455e7ec41b86d442ba3b2821f550b7ed2fdfe9a4ec353b17bfb",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "397": {
+     "file": "GLDS-397_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "e4c91ea06ce0360d149a2ee4eef65dffcae1075ea11b5a34da6dff61b0fe79d6",
+     "n_columns": 16,
+     "n_matched_metadata": 16,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 16
+    },
+    "419": {
+     "file": "GLDS-419_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "571a47f14aef7a1e54575dbbee38a02c4bfeaee1f0291f10b9258a03d429802b",
+     "n_columns": 12,
+     "n_matched_metadata": 12,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    }
+   },
+   "matches_registration": true
+  },
+  "RR-3": {
+   "eligible": true,
+   "blocks": [
+    "EYE",
+    "KIDNEY",
+    "LIVER"
+   ],
+   "nF": 5,
+   "nC": 4,
+   "animals_FLT": [
+    "RR3_FLT_F2",
+    "RR3_FLT_F3",
+    "RR3_FLT_F4",
+    "RR3_FLT_F5",
+    "RR3_FLT_F6"
+   ],
+   "animals_GC": [
+    "RR3_GC_G1",
+    "RR3_GC_G2",
+    "RR3_GC_G5",
+    "RR3_GC_G6"
+   ],
+   "wF": 9.566326530612242,
+   "wD": 7.174744897959183,
+   "kept_tissues": [
+    "OSD-137",
+    "OSD-162",
+    "OSD-163",
+    "OSD-194"
+   ],
+   "merge": {
+    "OSD-137": "LIVER",
+    "OSD-161": "ADRENAL",
+    "OSD-162": "EYE",
+    "OSD-163": "KIDNEY",
+    "OSD-194": "EYE",
+    "OSD-270": "HEART",
+    "OSD-352": "BRAIN"
+   },
+   "files": {
+    "137": {
+     "file": "GLDS-137_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "e844f4dbea42877847f22fff471c78f8a2e2e85132e20f5282a462765e231a1a",
+     "n_columns": 18,
+     "n_matched_metadata": 18,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "161": {
+     "file": "GLDS-161_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "03dd2a43e9f87ebfefd44723ea289a3afe0201a8d52d6a6f7784480b116b4e0a",
+     "n_columns": 15,
+     "n_matched_metadata": 15,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 10
+    },
+    "162": {
+     "file": "GLDS-162_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "02c0e5f153c149538d21635545ad198d393670b585e8b156d7bfac17d7387e59",
+     "n_columns": 15,
+     "n_matched_metadata": 15,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 10
+    },
+    "163": {
+     "file": "GLDS-163_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "34005e2aae1d799a0b3f30c89a8332cef702d2fa2b09d78322ba0c679481a164",
+     "n_columns": 18,
+     "n_matched_metadata": 18,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 12
+    },
+    "194": {
+     "file": "GLDS-194_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "cf04a844caf4ebda8995bbda6f807b1e9b2873ef99bea10515ef1367a16ff519",
+     "n_columns": 13,
+     "n_matched_metadata": 13,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 9
+    },
+    "270": {
+     "file": "GLDS-270_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "c55e7374fdfad879bdf16827f76e82c455184d3699b17eb84f70ca49a18aa217",
+     "n_columns": 5,
+     "n_matched_metadata": 5,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 5
+    },
+    "352": {
+     "file": "GLDS-352_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "12cbbf7f706668c3b331424b3eb360705fb07e5a6041ddafc4508f4902bed26b",
+     "n_columns": 6,
+     "n_matched_metadata": 6,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 6
+    }
+   },
+   "matches_registration": true
+  },
+  "RR-10 WT": {
+   "eligible": true,
+   "blocks": [
+    "BRAIN",
+    "KIDNEY",
+    "LUNG"
+   ],
+   "nF": 5,
+   "nC": 5,
+   "animals_FLT": [
+    "RR-10_FL-01",
+    "RR-10_FL-03",
+    "RR-10_FL-05",
+    "RR-10_FL-07",
+    "RR-10_FL-09"
+   ],
+   "animals_GC": [
+    "RR-10_GC-01",
+    "RR-10_GC-03",
+    "RR-10_GC-05",
+    "RR-10_GC-07",
+    "RR-10_GC-09"
+   ],
+   "wF": 9.566326530612242,
+   "wD": 9.566326530612242,
+   "kept_tissues": [
+    "OSD-462",
+    "OSD-563",
+    "OSD-564",
+    "OSD-612",
+    "OSD-900"
+   ],
+   "merge": {
+    "OSD-462": "KIDNEY",
+    "OSD-563": "BRAIN",
+    "OSD-564": "BRAIN",
+    "OSD-612": "BRAIN",
+    "OSD-667": "COLON",
+    "OSD-899": "CECUM",
+    "OSD-900": "LUNG"
+   },
+   "files": {
+    "462": {
+     "file": "GLDS-462_rna_seq_RSEM_Unnormalized_Counts_rRNArm_totRNA_GLbulkRNAseq.csv",
+     "sha256": "ca487dad0270e25ba63f1a5c813f829f7003e87252791a975572a4cef14344ee",
+     "n_columns": 49,
+     "n_matched_metadata": 49,
+     "n_matched_via_lib_tag": 49,
+     "unmatched": [],
+     "n_kept": 24
+    },
+    "563": {
+     "file": "GLDS-568_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "910ffdac373993de38c7c9785cd60c4ecf28ba29f77d670c3eb0cd2432f9cb91",
+     "n_columns": 10,
+     "n_matched_metadata": 10,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 10
+    },
+    "564": {
+     "file": "GLDS-569_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "9645027de67ab8fce8c60feecb0758598a45e23ad1013ca80023b2ca6f3b1ab7",
+     "n_columns": 10,
+     "n_matched_metadata": 10,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 10
+    },
+    "612": {
+     "file": "GLDS-588_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "cf1855bd6b15a7b1d5cafbd08a44d75e8298cb45c9d014a573557f3e4462bb6a",
+     "n_columns": 9,
+     "n_matched_metadata": 9,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 9
+    },
+    "667": {
+     "file": "GLDS-606_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "5e682ad76e55121f61ff1632ba37cb6d37e9f039270ebfd25e6624dfb7c1321d",
+     "n_columns": 39,
+     "n_matched_metadata": 39,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 9
+    },
+    "899": {
+     "file": "GLDS-728_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "c3e13796c8e39e075762e3abaf339292695e1fdfa0543018eda12f38721d9c54",
+     "n_columns": 64,
+     "n_matched_metadata": 64,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 10
+    },
+    "900": {
+     "file": "GLDS-729_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "ab96d8309f60c52949d43bc0ad383794924b553c8bc50bad8d29274a1f162899",
+     "n_columns": 42,
+     "n_matched_metadata": 42,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 10
+    }
+   },
+   "matches_registration": true
+  },
+  "MHU-3 Nrf2KO": {
+   "eligible": true,
+   "blocks": [
+    "Cerebrum",
+    "Liver",
+    "Spleen",
+    "Temporal Bone",
+    "brown adipose tissue",
+    "thymus",
+    "white adipose tissue"
+   ],
+   "nF": 6,
+   "nC": 6,
+   "animals_FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "animals_GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ],
+   "wF": 27.332361516034993,
+   "wD": 27.332361516034993,
+   "kept_tissues": [
+    "Cerebrum",
+    "Liver",
+    "Spleen",
+    "Temporal Bone",
+    "brown adipose tissue",
+    "thymus",
+    "white adipose tissue"
+   ],
+   "merge": {
+    "Cerebrum": "Cerebrum",
+    "Kidney": "Kidney",
+    "Liver": "Liver",
+    "Mandibular bone": "Mandibular bone",
+    "Spleen": "Spleen",
+    "Temporal Bone": "Temporal Bone",
+    "brown adipose tissue": "brown adipose tissue",
+    "thymus": "thymus",
+    "white adipose tissue": "white adipose tissue"
+   },
+   "files": {
+    "457": {
+     "file": "GLDS-457_rna_seq_RSEM_Unnormalized_Counts_rRNArm_GLbulkRNAseq.csv",
+     "sha256": "849fc467191d4e1c5c1ee02ed33fd2d10bef8bc6686d4920a2e757d06aacb7be",
+     "n_columns": 192,
+     "n_matched_metadata": 192,
+     "n_matched_via_lib_tag": 0,
+     "unmatched": [],
+     "n_kept": 96
+    }
+   },
+   "matches_registration": true
+  }
+ },
+ "h2_critical": {
+  "MHU-3 Nrf2KO|RR-1|RR-10 WT|RR-3": 0.03419297846106816,
+  "RR-1|RR-3": -0.07937246037936174,
+  "RR-1|RR-10 WT|RR-3": -0.0374206769053376,
+  "MHU-3 Nrf2KO|RR-10 WT|RR-3": 0.005540240793236274,
+  "MHU-3 Nrf2KO|RR-1|RR-10 WT": 0.020881236921942145,
+  "MHU-3 Nrf2KO|RR-1|RR-3": 0.013140624605045998,
+  "equal weights|MHU-3 Nrf2KO|RR-1|RR-10 WT|RR-3": 0.0052515337406828415
+ }
+}

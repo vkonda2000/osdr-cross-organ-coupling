@@ -1,0 +1,275 @@
+doi 10.17605/OSF.IO/684TA; PRIMARY; rho_weights 0.3
+
+######## RR-1
+[base] FLT: n=6 blocks=4 ICC=0.132 p=0.3173
+[base] GC: n=5 at m=5: ICC flight=0.095 GC=0.376; diff ~90% CI [-0.787,0.382] (floored-control CI [-0.787,0.254], log only)
+[base] random-axis ICC mean=0.050 q95=0.416
+[adj_weight] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=1
+[adj_rin] NOT ESTIMABLE: group FLT tissue OSD-397 n=9 covariates=1
+[adj_rin] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=1
+[adj_rin] NOT ESTIMABLE: group FLT tissue OSD-99 n=6 covariates=1
+[adj_rin] NOT ESTIMABLE: group GC tissue OSD-99 n=6 covariates=1
+[adj_batch] NO COVARIATE AVAILABLE in any block
+[adj_ieg] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=1
+[adj_clock] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=1
+[adj_ieg_clock] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group GC tissue OSD-98 n=5 covariates=2
+[adj_qc1] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=1
+[adj_qc2] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=2
+[adj_qc2] NOT ESTIMABLE: group GC tissue OSD-98 n=5 covariates=2
+[adj_genpc1] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=1
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-100 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-101 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-102 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-103 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-104 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-105 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-397 n=9 covariates=4
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-419 n=4 covariates=5
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-98 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-99 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-100 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-101 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-102 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-103 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-104 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-105 n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-419 n=8 covariates=5
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-98 n=5 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-99 n=6 covariates=4
+[base] verdict FAIL retained=1.00 {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False}
+[adj_weight] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-419']}
+[adj_rin] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-397', 'FLT:OSD-419', 'FLT:OSD-99', 'GC:OSD-99']}
+[adj_batch] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-419']}
+[adj_clock] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-419']}
+[adj_ieg_clock] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-419', 'GC:OSD-98']}
+[adj_qc1] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-419']}
+[adj_qc2] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-419', 'GC:OSD-98']}
+[adj_genpc1] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-419']}
+[adj_all] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-100', 'FLT:OSD-101', 'FLT:OSD-102', 'FLT:OSD-103', 'FLT:OSD-104', 'FLT:OSD-105', 'FLT:OSD-397', 'FLT:OSD-419', 'FLT:OSD-98', 'FLT:OSD-99', 'GC:OSD-100', 'GC:OSD-101', 'GC:OSD-102', 'GC:OSD-103', 'GC:OSD-104', 'GC:OSD-105', 'GC:OSD-419', 'GC:OSD-98', 'GC:OSD-99']}
+[genpc1_diag] OSD-100: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.110
+[genpc1_diag] OSD-101: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.056
+[genpc1_diag] OSD-102: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.003
+[genpc1_diag] OSD-103: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.116
+[genpc1_diag] OSD-104: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.038
+[genpc1_diag] OSD-105: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.006
+[genpc1_diag] OSD-397: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.121
+[genpc1_diag] OSD-419: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.016
+[genpc1_diag] OSD-98: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.087
+[genpc1_diag] OSD-99: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.058
+
+######## RR-3
+[base] FLT: n=5 blocks=3 ICC=-0.142 p=0.7445
+[base] GC: n=4 at m=4: ICC flight=-0.152 GC=-0.328; diff ~90% CI [-1.106,0.303] (floored-control CI [-1.106,-0.050], log only)
+[base] BSL: MISSING (counted as failed check)
+[base] random-axis ICC mean=0.026 q95=0.539
+[adj_weight] FLT: n=5 blocks=3 ICC=-0.063 p=0.6801
+[adj_weight] GC: n=4 at m=4: ICC flight=-0.061 GC=-0.220; diff ~90% CI [-0.656,1.274] (floored-control CI [-0.656,1.000], log only)
+[adj_weight] BSL: MISSING (counted as failed check)
+[adj_weight] random-axis ICC mean=0.080 q95=0.654
+[adj_rin] NOT ESTIMABLE: group GC tissue OSD-162 n=5 covariates=1
+[adj_rin] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=1
+[adj_rin] NOT ESTIMABLE: group BSL tissue OSD-162 n=5 covariates=1
+[adj_rin] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=1
+[adj_batch] NO COVARIATE AVAILABLE in any block
+[adj_ieg] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=1
+[adj_ieg] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=1
+[adj_clock] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=1
+[adj_clock] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=1
+[adj_ieg_clock] NOT ESTIMABLE: group FLT tissue OSD-162 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group FLT tissue OSD-194 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group GC tissue OSD-162 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group BSL tissue OSD-162 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=2
+[adj_qc1] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=1
+[adj_qc1] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=1
+[adj_qc2] NOT ESTIMABLE: group FLT tissue OSD-162 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group FLT tissue OSD-194 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group GC tissue OSD-162 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=2
+[adj_qc2] NOT ESTIMABLE: group BSL tissue OSD-162 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=2
+[adj_genpc1] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=1
+[adj_genpc1] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=1
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-137 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-162 n=5 covariates=4
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-163 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-194 n=5 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-137 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-162 n=5 covariates=5
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-163 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-194 n=4 covariates=4
+[adj_all] NOT ESTIMABLE: group BSL tissue OSD-137 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group BSL tissue OSD-162 n=5 covariates=5
+[adj_all] NOT ESTIMABLE: group BSL tissue OSD-163 n=6 covariates=4
+[adj_all] NOT ESTIMABLE: group BSL tissue OSD-194 n=4 covariates=4
+[adj_weight] permutation-calibration percentile=0.945
+[base] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False}
+[adj_weight] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_rin] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-162', 'BSL:OSD-194', 'GC:OSD-162', 'GC:OSD-194']}
+[adj_batch] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+[adj_clock] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+[adj_ieg_clock] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-162', 'BSL:OSD-194', 'FLT:OSD-162', 'FLT:OSD-194', 'GC:OSD-162', 'GC:OSD-194']}
+[adj_qc1] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+[adj_qc2] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-162', 'BSL:OSD-194', 'FLT:OSD-162', 'FLT:OSD-194', 'GC:OSD-162', 'GC:OSD-194']}
+[adj_genpc1] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+[adj_all] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-137', 'BSL:OSD-162', 'BSL:OSD-163', 'BSL:OSD-194', 'FLT:OSD-137', 'FLT:OSD-162', 'FLT:OSD-163', 'FLT:OSD-194', 'GC:OSD-137', 'GC:OSD-162', 'GC:OSD-163', 'GC:OSD-194']}
+[genpc1_diag] OSD-137: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.062
+[genpc1_diag] OSD-162: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.032
+[genpc1_diag] OSD-163: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.336
+[genpc1_diag] OSD-194: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.197
+
+######## RR-10 WT
+[base] FLT: n=5 blocks=3 ICC=-0.147 p=0.7311
+[base] GC: n=5 at m=5: ICC flight=-0.147 GC=-0.152; diff ~90% CI [-0.645,0.418] (floored-control CI [-0.645,0.180], log only)
+[base] VIV: MISSING (counted as failed check)
+[base] BSL: MISSING (counted as failed check)
+[base] random-axis ICC mean=0.072 q95=0.550
+[adj_weight] NOT ESTIMABLE: group FLT tissue OSD-462 n=10 covariates=1
+[adj_weight] NOT ESTIMABLE: group GC tissue OSD-462 n=10 covariates=1
+[adj_weight] NOT ESTIMABLE: group BSL tissue OSD-462 n=10 covariates=1
+[adj_rin] NOT ESTIMABLE: group FLT tissue OSD-462 n=10 covariates=1
+[adj_rin] NOT ESTIMABLE: group GC tissue OSD-462 n=10 covariates=1
+[adj_rin] NOT ESTIMABLE: group BSL tissue OSD-462 n=10 covariates=1
+[adj_batch] FLT: n=5 blocks=3 ICC=0.227 p=0.2783
+[adj_batch] GC: n=5 at m=5: ICC flight=0.227 GC=-0.152; diff ~90% CI [-0.405,0.994] (floored-control CI [-0.405,0.742], log only)
+[adj_batch] VIV: MISSING (counted as failed check)
+[adj_batch] BSL: MISSING (counted as failed check)
+[adj_batch] random-axis ICC mean=0.026 q95=0.565
+[adj_ieg] NOT ESTIMABLE: group FLT tissue OSD-612 n=4 covariates=1
+[adj_clock] NOT ESTIMABLE: group FLT tissue OSD-612 n=4 covariates=1
+[adj_ieg_clock] NOT ESTIMABLE: group FLT tissue OSD-563 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group FLT tissue OSD-564 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group FLT tissue OSD-612 n=4 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group FLT tissue OSD-900 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group GC tissue OSD-563 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group GC tissue OSD-564 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group GC tissue OSD-612 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group GC tissue OSD-900 n=5 covariates=2
+[adj_ieg_clock] NOT ESTIMABLE: group VIV tissue OSD-900 n=5 covariates=2
+[adj_qc1] NOT ESTIMABLE: group FLT tissue OSD-612 n=4 covariates=1
+[adj_qc2] NOT ESTIMABLE: group FLT tissue OSD-563 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group FLT tissue OSD-564 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group FLT tissue OSD-612 n=4 covariates=2
+[adj_qc2] NOT ESTIMABLE: group FLT tissue OSD-900 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group GC tissue OSD-563 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group GC tissue OSD-564 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group GC tissue OSD-612 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group GC tissue OSD-900 n=5 covariates=2
+[adj_qc2] NOT ESTIMABLE: group VIV tissue OSD-900 n=5 covariates=2
+[adj_genpc1] NOT ESTIMABLE: group FLT tissue OSD-612 n=4 covariates=1
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-462 n=10 covariates=5
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-563 n=5 covariates=4
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-564 n=5 covariates=4
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-612 n=4 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue OSD-900 n=5 covariates=5
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-462 n=10 covariates=5
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-563 n=5 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-564 n=5 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-612 n=5 covariates=4
+[adj_all] NOT ESTIMABLE: group GC tissue OSD-900 n=5 covariates=5
+[adj_all] NOT ESTIMABLE: group VIV tissue OSD-900 n=5 covariates=5
+[adj_all] NOT ESTIMABLE: group BSL tissue OSD-462 n=10 covariates=5
+[adj_all] NOT ESTIMABLE: group BSL tissue OSD-900 n=6 covariates=5
+[adj_batch] permutation-calibration percentile=1.000
+[base] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': False, 'diffCI>0 vs VIV': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False}
+[adj_weight] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-462', 'FLT:OSD-462', 'GC:OSD-462']}
+[adj_rin] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-462', 'FLT:OSD-462', 'GC:OSD-462']}
+[adj_batch] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': False, 'diffCI>0 vs VIV': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_ieg] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-612']}
+[adj_clock] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-612']}
+[adj_ieg_clock] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-563', 'FLT:OSD-564', 'FLT:OSD-612', 'FLT:OSD-900', 'GC:OSD-563', 'GC:OSD-564', 'GC:OSD-612', 'GC:OSD-900', 'VIV:OSD-900']}
+[adj_qc1] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-612']}
+[adj_qc2] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-563', 'FLT:OSD-564', 'FLT:OSD-612', 'FLT:OSD-900', 'GC:OSD-563', 'GC:OSD-564', 'GC:OSD-612', 'GC:OSD-900', 'VIV:OSD-900']}
+[adj_genpc1] verdict N/E retained=nan {'not_estimable': ['FLT:OSD-612']}
+[adj_all] verdict N/E retained=nan {'not_estimable': ['BSL:OSD-462', 'BSL:OSD-900', 'FLT:OSD-462', 'FLT:OSD-563', 'FLT:OSD-564', 'FLT:OSD-612', 'FLT:OSD-900', 'GC:OSD-462', 'GC:OSD-563', 'GC:OSD-564', 'GC:OSD-612', 'GC:OSD-900', 'VIV:OSD-900']}
+[genpc1_diag] OSD-462: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.054
+[genpc1_diag] OSD-563: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.244
+[genpc1_diag] OSD-564: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.074
+[genpc1_diag] OSD-612: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.127
+[genpc1_diag] OSD-900: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.099
+[genpc1_diag] FLT: cross-organ mean r^2 of generic PC1=0.349 n=4 blocks=5 (null ~0.333)
+[genpc1_diag] GC: cross-organ mean r^2 of generic PC1=0.261 n=5 blocks=5 (null ~0.250)
+
+######## MHU-3 Nrf2KO
+[base] FLT: n=6 blocks=7 ICC=-0.047 p=0.7143
+[base] GC: n=6 at m=6: ICC flight=-0.047 GC=0.213; diff ~90% CI [-0.483,0.065] (floored-control CI [-0.483,0.002], log only)
+[base] random-axis ICC mean=0.009 q95=0.192
+[adj_weight] NO COVARIATE AVAILABLE in any block
+[adj_rin] NO COVARIATE AVAILABLE in any block
+[adj_batch] NO COVARIATE AVAILABLE in any block
+[adj_ieg] FLT: n=6 blocks=7 ICC=-0.078 p=0.8402
+[adj_ieg] GC: n=6 at m=6: ICC flight=-0.078 GC=0.142; diff ~90% CI [-0.347,-0.005] (floored-control CI [-0.347,-0.025], log only)
+[adj_ieg] random-axis ICC mean=0.026 q95=0.257
+[adj_clock] FLT: n=6 blocks=7 ICC=-0.102 p=0.9126
+[adj_clock] GC: n=6 at m=6: ICC flight=-0.102 GC=0.075; diff ~90% CI [-0.367,-0.008] (floored-control CI [-0.367,-0.062], log only)
+[adj_clock] random-axis ICC mean=0.023 q95=0.216
+[adj_ieg_clock] FLT: n=6 blocks=7 ICC=-0.045 p=0.6981
+[adj_ieg_clock] GC: n=6 at m=6: ICC flight=-0.045 GC=-0.008; diff ~90% CI [-0.164,0.076] (floored-control CI [-0.164,0.024], log only)
+[adj_ieg_clock] random-axis ICC mean=0.022 q95=0.261
+[adj_qc1] FLT: n=6 blocks=7 ICC=-0.037 p=0.6733
+[adj_qc1] GC: n=6 at m=6: ICC flight=-0.037 GC=0.151; diff ~90% CI [-0.433,0.114] (floored-control CI [-0.433,-0.016], log only)
+[adj_qc1] random-axis ICC mean=0.030 q95=0.214
+[adj_qc2] FLT: n=6 blocks=7 ICC=0.017 p=0.4657
+[adj_qc2] GC: n=6 at m=6: ICC flight=0.017 GC=0.134; diff ~90% CI [-0.299,0.231] (floored-control CI [-0.299,0.187], log only)
+[adj_qc2] random-axis ICC mean=0.029 q95=0.204
+[adj_genpc1] FLT: n=6 blocks=7 ICC=0.006 p=0.5091
+[adj_genpc1] GC: n=6 at m=6: ICC flight=0.006 GC=0.219; diff ~90% CI [-0.456,0.078] (floored-control CI [-0.456,-0.009], log only)
+[adj_genpc1] random-axis ICC mean=0.030 q95=0.275
+[adj_all] NOT ESTIMABLE: group FLT tissue Cerebrum n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue Liver n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue Spleen n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue Temporal Bone n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue brown adipose tissue n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue thymus n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group FLT tissue white adipose tissue n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue Cerebrum n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue Liver n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue Spleen n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue Temporal Bone n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue brown adipose tissue n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue thymus n=6 covariates=3
+[adj_all] NOT ESTIMABLE: group GC tissue white adipose tissue n=6 covariates=3
+[adj_ieg] permutation-calibration percentile=0.195
+[adj_clock] permutation-calibration percentile=0.125
+[adj_ieg_clock] permutation-calibration percentile=0.380
+[adj_qc1] permutation-calibration percentile=0.370
+[adj_qc2] permutation-calibration percentile=0.640
+[base] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False}
+[adj_weight] verdict N/A retained=nan {'no_covariate': True}
+[adj_rin] verdict N/A retained=nan {'no_covariate': True}
+[adj_batch] verdict N/A retained=nan {'no_covariate': True}
+[adj_ieg] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_clock] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_ieg_clock] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_qc1] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_qc2] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+[adj_genpc1] verdict FAIL retained=nan {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'survives_generic(one-way)': False}
+[adj_all] verdict N/E retained=nan {'not_estimable': ['FLT:Cerebrum', 'FLT:Liver', 'FLT:Spleen', 'FLT:Temporal Bone', 'FLT:brown adipose tissue', 'FLT:thymus', 'FLT:white adipose tissue', 'GC:Cerebrum', 'GC:Liver', 'GC:Spleen', 'GC:Temporal Bone', 'GC:brown adipose tissue', 'GC:thymus', 'GC:white adipose tissue']}
+[genpc1_diag] Cerebrum: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.003
+[genpc1_diag] Liver: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.101
+[genpc1_diag] Spleen: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.063
+[genpc1_diag] Temporal Bone: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.145
+[genpc1_diag] brown adipose tissue: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.178
+[genpc1_diag] thymus: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.071
+[genpc1_diag] white adipose tissue: |corr(flight PC1 loadings, non-axis flight-minus-GC diff)|=0.078
+[genpc1_diag] FLT: cross-organ mean r^2 of generic PC1=0.468 n=6 blocks=7 (null ~0.200)
+[genpc1_diag] GC: cross-organ mean r^2 of generic PC1=0.330 n=6 blocks=7 (null ~0.200)
+[PRIMARY] pooled flight ICC=-0.029 p=0.7649 90% boot [-0.182,0.064]; random-set q95=0.220 (descriptive); pooled Delta=-0.166 p=nan 90% boot [-0.406,0.024] (98 degenerate resamples skipped); c=0.0342; outcome H2
+[PRIMARY] RR-1: n 6/5 k 4 flight ICC=0.132 Delta=-0.276 wF=16.96 wD=13.57 boot SE flight=0.209 Delta=0.355
+[PRIMARY] RR-3: n 5/4 k 3 flight ICC=-0.142 Delta=0.172 wF=9.57 wD=7.17 boot SE flight=0.090 Delta=0.355
+[PRIMARY] RR-10 WT: n 5/5 k 3 flight ICC=-0.147 Delta=0.006 wF=9.57 wD=9.57 boot SE flight=0.212 Delta=0.319
+[PRIMARY] MHU-3 Nrf2KO: n 6/6 k 7 flight ICC=-0.047 Delta=-0.260 wF=27.33 wD=27.33 boot SE flight=0.086 Delta=0.162
+[PRIMARY] sensitivity HKSJ flight: -0.079 [-0.182,0.024]
+[PRIMARY] sensitivity HKSJ Delta: -0.167 [-0.385,0.050]
+[PRIMARY] independent: flight=0.033 p=0.5177 Delta=-0.121 p=0.6923 flight estimate=0.033 outcome H3
+[PRIMARY] without MHU-3 Nrf2KO: flight=-0.015 p=0.6589 Delta=-0.081 p=0.6709 flight estimate=-0.015 outcome H3
+[PRIMARY] leave out RR-1: flight=-0.087 p=0.8896 Delta=-0.132 p=0.8457 flight estimate=-0.087 outcome H2
+[PRIMARY] leave out RR-3: flight=-0.008 p=0.6558 Delta=-0.214 p=0.9445 flight estimate=-0.008 outcome H2 (equivalent to floor 5)
+[PRIMARY] leave out RR-10 WT: flight=-0.008 p=0.6589 Delta=-0.200 p=0.9323 flight estimate=-0.008 outcome H2
+[PRIMARY] leave out MHU-3 Nrf2KO: flight=-0.015 p=0.6652 Delta=-0.081 p=0.6710 flight estimate=-0.015 outcome H3
+[PRIMARY] equal weights: flight=-0.051 p=0.7900 Delta p=nan outcome H2
+[PRIMARY] dependence label=False (H1 outcomes only: independent-pool flight <= 0, or flight without MHU-3 Nrf2KO <= 0)

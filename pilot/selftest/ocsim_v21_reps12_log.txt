@@ -1,0 +1,2 @@
+ocsim v2.1: reps=12 nperm=1000 nrand=50 G=2000 K=200 rho_w=0.3; real memberships; H2 critical c=0.0342
+a null                     rF=0.0 rC=0.0 eff=0.8 gen=0: H1a=0.000 H1b=0.083 H2=0.500 H3=0.417 | pooled flight ICC=0.050 control ICC=0.058 pooled Delta=0.006 | given H1: indep<=0 0.00 noKO<=0 0.00 | flight>random q95 0.08  (6s)

@@ -1,0 +1,84 @@
+  OSD-48: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-98: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-99: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-100: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-101: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-102: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-103: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-104: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-105: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-397: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-419: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+RR-1: blocks 4, complete FLT 6 / GC 5 (matches eligibility log)
+  OSD-137: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-161: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-162: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-163: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-194: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-270: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-352: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+RR-3: blocks 3, complete FLT 5 / GC 4 (matches eligibility log)
+  OSD-462: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-563: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-564: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-612: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-667: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-899: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-900: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+RR-10 WT: blocks 3, complete FLT 5 / GC 5 (matches eligibility log)
+  OSD-457: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+MHU-3 Nrf2KO: blocks 7, complete FLT 6 / GC 6 (matches eligibility log)
+RR-1: blocks used 10/10; complete animals {'FLT': 2, 'GC': 1}
+RR-1: tissues with weight=2 rin=3 qc=10 of 10
+  RR-1 [base] FAIL retained - {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False}
+  RR-1 [adj_weight] N/E retained n/a {'not_estimable': ['FLT:OSD-419']}
+  RR-1 [adj_rin] N/E retained n/a {'not_estimable': ['FLT:OSD-397', 'FLT:OSD-419', 'FLT:OSD-99', 'GC:OSD-99']}
+  RR-1 [adj_batch] N/A retained n/a {'no_covariate': True}
+  RR-1 [adj_ieg] N/E retained n/a {'not_estimable': ['FLT:OSD-419']}
+  RR-1 [adj_clock] N/E retained n/a {'not_estimable': ['FLT:OSD-419']}
+  RR-1 [adj_ieg_clock] N/E retained n/a {'not_estimable': ['FLT:OSD-419', 'GC:OSD-98']}
+  RR-1 [adj_qc1] N/E retained n/a {'not_estimable': ['FLT:OSD-419']}
+  RR-1 [adj_qc2] N/E retained n/a {'not_estimable': ['FLT:OSD-419', 'GC:OSD-98']}
+  RR-1 [adj_genpc1] N/E retained n/a {'not_estimable': ['FLT:OSD-419']}
+  RR-1 [adj_all] N/E retained n/a {'not_estimable': ['FLT:OSD-100', 'FLT:OSD-101', 'FLT:OSD-102', 'FLT:OSD-103', 'FLT:OSD-104', 'FLT:OSD-105', 'FLT:OSD-397', 'FLT:OSD-419', 'FLT:OSD-98', 'FLT:OSD-99', 'GC:OSD-100', 'GC:OSD-101', 'GC:OSD-102', 'GC:OSD-103', 'GC:OSD-104', 'GC:OSD-105', 'GC:OSD-419', 'GC:OSD-98', 'GC:OSD-99']}
+RR-3: blocks used 4/4; complete animals {'FLT': 0, 'GC': 0, 'BSL': 0}
+RR-3: tissues with weight=3 rin=2 qc=4 of 4
+  RR-3 [base] FAIL retained - {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False}
+  RR-3 [adj_weight] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+  RR-3 [adj_rin] N/E retained n/a {'not_estimable': ['BSL:OSD-162', 'BSL:OSD-194', 'GC:OSD-162', 'GC:OSD-194']}
+  RR-3 [adj_batch] N/A retained n/a {'no_covariate': True}
+  RR-3 [adj_ieg] N/E retained n/a {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+  RR-3 [adj_clock] N/E retained n/a {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+  RR-3 [adj_ieg_clock] N/E retained n/a {'not_estimable': ['BSL:OSD-162', 'BSL:OSD-194', 'FLT:OSD-162', 'FLT:OSD-194', 'GC:OSD-162', 'GC:OSD-194']}
+  RR-3 [adj_qc1] N/E retained n/a {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+  RR-3 [adj_qc2] N/E retained n/a {'not_estimable': ['BSL:OSD-162', 'BSL:OSD-194', 'FLT:OSD-162', 'FLT:OSD-194', 'GC:OSD-162', 'GC:OSD-194']}
+  RR-3 [adj_genpc1] N/E retained n/a {'not_estimable': ['BSL:OSD-194', 'GC:OSD-194']}
+  RR-3 [adj_all] N/E retained n/a {'not_estimable': ['BSL:OSD-137', 'BSL:OSD-162', 'BSL:OSD-163', 'BSL:OSD-194', 'FLT:OSD-137', 'FLT:OSD-162', 'FLT:OSD-163', 'FLT:OSD-194', 'GC:OSD-137', 'GC:OSD-162', 'GC:OSD-163', 'GC:OSD-194']}
+RR-10 WT: blocks used 5/5; complete animals {'FLT': 4, 'GC': 5, 'VIV': 0, 'BSL': 0}
+RR-10 WT: tissues with weight=3 rin=4 qc=5 of 5
+  RR-10 WT [base] FAIL retained - {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': False, 'diffCI>0 vs VIV': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False}
+  RR-10 WT [adj_weight] N/E retained n/a {'not_estimable': ['BSL:OSD-462', 'FLT:OSD-462', 'GC:OSD-462']}
+  RR-10 WT [adj_rin] N/E retained n/a {'not_estimable': ['BSL:OSD-462', 'FLT:OSD-462', 'GC:OSD-462']}
+  RR-10 WT [adj_batch] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': True, 'diffCI>0 vs GC': False, 'flight>VIV': False, 'diffCI>0 vs VIV': False, 'flight>BSL': False, 'diffCI>0 vs BSL': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+  RR-10 WT [adj_ieg] N/E retained n/a {'not_estimable': ['FLT:OSD-612']}
+  RR-10 WT [adj_clock] N/E retained n/a {'not_estimable': ['FLT:OSD-612']}
+  RR-10 WT [adj_ieg_clock] N/E retained n/a {'not_estimable': ['FLT:OSD-563', 'FLT:OSD-564', 'FLT:OSD-612', 'FLT:OSD-900', 'GC:OSD-563', 'GC:OSD-564', 'GC:OSD-612', 'GC:OSD-900', 'VIV:OSD-900']}
+  RR-10 WT [adj_qc1] N/E retained n/a {'not_estimable': ['FLT:OSD-612']}
+  RR-10 WT [adj_qc2] N/E retained n/a {'not_estimable': ['FLT:OSD-563', 'FLT:OSD-564', 'FLT:OSD-612', 'FLT:OSD-900', 'GC:OSD-563', 'GC:OSD-564', 'GC:OSD-612', 'GC:OSD-900', 'VIV:OSD-900']}
+  RR-10 WT [adj_genpc1] N/E retained n/a {'not_estimable': ['FLT:OSD-612']}
+  RR-10 WT [adj_all] N/E retained n/a {'not_estimable': ['BSL:OSD-462', 'BSL:OSD-900', 'FLT:OSD-462', 'FLT:OSD-563', 'FLT:OSD-564', 'FLT:OSD-612', 'FLT:OSD-900', 'GC:OSD-462', 'GC:OSD-563', 'GC:OSD-564', 'GC:OSD-612', 'GC:OSD-900', 'VIV:OSD-900']}
+MHU-3 Nrf2KO: blocks used 7/7; complete animals {'FLT': 6, 'GC': 6}
+MHU-3 Nrf2KO: tissues with weight=0 rin=0 qc=7 of 7
+  MHU-3 Nrf2KO [base] FAIL retained - {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False}
+  MHU-3 Nrf2KO [adj_weight] N/A retained n/a {'no_covariate': True}
+  MHU-3 Nrf2KO [adj_rin] N/A retained n/a {'no_covariate': True}
+  MHU-3 Nrf2KO [adj_batch] N/A retained n/a {'no_covariate': True}
+  MHU-3 Nrf2KO [adj_ieg] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+  MHU-3 Nrf2KO [adj_clock] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+  MHU-3 Nrf2KO [adj_ieg_clock] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+  MHU-3 Nrf2KO [adj_qc1] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+  MHU-3 Nrf2KO [adj_qc2] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'drop_beyond_chance(p<0.05)': False, 'material_confound(beyond_chance&retained<75%)': False}
+  MHU-3 Nrf2KO [adj_genpc1] FAIL retained n/a {'flight_perm_p<0.05': False, 'flight>GC': False, 'diffCI>0 vs GC': False, 'flight>random_q95': False, 'survives_generic(one-way)': False}
+  MHU-3 Nrf2KO [adj_all] N/E retained n/a {'not_estimable': ['FLT:Cerebrum', 'FLT:Liver', 'FLT:Spleen', 'FLT:Temporal Bone', 'FLT:brown adipose tissue', 'FLT:thymus', 'FLT:white adipose tissue', 'GC:Cerebrum', 'GC:Liver', 'GC:Spleen', 'GC:Temporal Bone', 'GC:brown adipose tissue', 'GC:thymus', 'GC:white adipose tissue']}
+== PRIMARY OUTCOME: H2
+Details written locally to /mnt/d/Projects/Research/drivendata/data-to-discovery/pilot/results/confirm_primary.txt

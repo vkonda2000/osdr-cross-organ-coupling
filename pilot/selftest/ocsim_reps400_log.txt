@@ -1,0 +1,8 @@
+ocsim: reps=400 nperm=2000 nrand=100 G=2000 K=200; H2 critical c=0.0258
+a null         rF=0.0 rC=0.0: H1a=0.010 H1b=0.022 H1c=0.003 H2=0.515 H3=0.450 | mean pooled flight ICC=0.033 mean control ICC=0.053 mean Delta=0.004  (190s)
+b equal 0.3    rF=0.3 rC=0.3: H1a=0.048 H1b=0.677 H1c=0.005 H2=0.028 H3=0.242 | mean pooled flight ICC=0.276 mean control ICC=0.273 mean Delta=-0.001  (475s)
+b equal 0.6    rF=0.6 rC=0.6: H1a=0.058 H1b=0.922 H1c=0.000 H2=0.000 H3=0.020 | mean pooled flight ICC=0.519 mean control ICC=0.497 mean Delta=0.012  (781s)
+c flight 0.2   rF=0.2 rC=0.0: H1a=0.188 H1b=0.263 H1c=0.013 H2=0.087 H3=0.450 | mean pooled flight ICC=0.191 mean control ICC=0.059 mean Delta=0.139  (1030s)
+d flight 0.3   rF=0.3 rC=0.0: H1a=0.320 H1b=0.343 H1c=0.015 H2=0.030 H3=0.292 | mean pooled flight ICC=0.269 mean control ICC=0.062 mean Delta=0.203  (1313s)
+d flight 0.4   rF=0.4 rC=0.0: H1a=0.560 H1b=0.278 H1c=0.005 H2=0.010 H3=0.147 | mean pooled flight ICC=0.353 mean control ICC=0.052 mean Delta=0.308  (1673s)
+d flight 0.6   rF=0.6 rC=0.0: H1a=0.818 H1b=0.147 H1c=0.000 H2=0.000 H3=0.035 | mean pooled flight ICC=0.517 mean control ICC=0.066 mean Delta=0.422  (2022s)

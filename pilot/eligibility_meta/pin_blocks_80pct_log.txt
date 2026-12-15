@@ -1,0 +1,72 @@
+
+=== RR-1
+   OSD-100:EYE                  FLT  6  GC  6
+   OSD-101:MUSCLE               FLT  6  GC  6
+   OSD-102:KIDNEY               FLT  6  GC  6
+   OSD-103:MUSCLE               FLT  6  GC  6
+   OSD-104:MUSCLE               FLT  6  GC  6
+   OSD-105:MUSCLE               FLT  6  GC  6
+   OSD-397:EYE                  FLT  9  GC  7
+   OSD-419:MUSCLE               FLT  4  GC  8
+   OSD-48:LIVER                 FLT  5  GC  5
+   OSD-98:ADRENAL               FLT  6  GC  5
+   OSD-99:MUSCLE                FLT  6  GC  6
+   blocks (merged): ADRENAL=6/5, EYE=10/8, KIDNEY=6/6, LIVER=5/5, MUSCLE=8/10
+   80% rule (best flight n 10): kept ['EYE', 'MUSCLE']
+   ['EYE', 'MUSCLE'] -> complete FLT 8 / GC 8
+   ELIGIBLE=False  k=2  w_flight=14  w_delta=14
+   complete FLT: ['RR1_FLT_M23', 'RR1_FLT_M24', 'RR1_FLT_M25', 'RR1_FLT_M26', 'RR1_FLT_M27', 'RR1_FLT_M28', 'RR1_FLT_M29', 'RR1_FLT_M30']
+   complete GC : ['RR1_GC_M31', 'RR1_GC_M32', 'RR1_GC_M33', 'RR1_GC_M34', 'RR1_GC_M35', 'RR1_GC_M36', 'RR1_GC_M37', 'RR1_GC_M38']
+
+=== RR-3
+   OSD-137:LIVER                FLT  6  GC  6
+   OSD-161:ADRENAL              FLT  5  GC  5
+   OSD-162:EYE                  FLT  5  GC  5
+   OSD-163:KIDNEY               FLT  6  GC  6
+   OSD-194:EYE                  FLT  5  GC  4
+   OSD-270:HEART                FLT  3  GC  2
+   OSD-352:BRAIN                FLT  3  GC  3
+   blocks (merged): ADRENAL=5/5, BRAIN=3/3, EYE=10/9, HEART=3/2, KIDNEY=6/6, LIVER=6/6
+   80% rule (best flight n 10): kept ['EYE']
+   ['EYE'] -> complete FLT 10 / GC 9
+   ELIGIBLE=False  k=1  w_flight=0  w_delta=0
+   complete FLT: ['RR3_FLT_F1', 'RR3_FLT_F10', 'RR3_FLT_F2', 'RR3_FLT_F3', 'RR3_FLT_F4', 'RR3_FLT_F5', 'RR3_FLT_F6', 'RR3_FLT_F7', 'RR3_FLT_F8', 'RR3_FLT_F9']
+   complete GC : ['RR3_GC_G1', 'RR3_GC_G10', 'RR3_GC_G2', 'RR3_GC_G4', 'RR3_GC_G5', 'RR3_GC_G6', 'RR3_GC_G7', 'RR3_GC_G8', 'RR3_GC_G9']
+
+=== RR-10 WT
+   OSD-462:KIDNEY               FLT 10  GC 10
+   OSD-563:BRAIN                FLT  5  GC  5
+   OSD-564:BRAIN                FLT  5  GC  5
+   OSD-612:BRAIN                FLT  5  GC  5
+   OSD-667:COLON                FLT  4  GC  5
+   OSD-899:CECUM                FLT  5  GC  5
+   OSD-900:LUNG                 FLT  5  GC  5
+   blocks (merged): BRAIN=5/5, CECUM=5/5, COLON=4/5, KIDNEY=10/10, LUNG=5/5
+   80% rule (best flight n 10): kept ['KIDNEY']
+   ['KIDNEY'] -> complete FLT 10 / GC 10
+   ELIGIBLE=False  k=1  w_flight=0  w_delta=0
+   complete FLT: ['RR-10_FL-01', 'RR-10_FL-03', 'RR-10_FL-05', 'RR-10_FL-07', 'RR-10_FL-09', 'RR-10_FL-12', 'RR-10_FL-14', 'RR-10_FL-16', 'RR-10_FL-18', 'RR-10_FL-20']
+   complete GC : ['RR-10_GC-01', 'RR-10_GC-03', 'RR-10_GC-05', 'RR-10_GC-07', 'RR-10_GC-09', 'RR-10_GC-12', 'RR-10_GC-14', 'RR-10_GC-16', 'RR-10_GC-18', 'RR-10_GC-20']
+
+=== MHU-3 Nrf2KO
+   OSD-457:BROWN ADIPOSE TISSUE FLT  6  GC  6
+   OSD-457:CEREBRUM             FLT  6  GC  6
+   OSD-457:KIDNEY               FLT  3  GC  3
+   OSD-457:LIVER                FLT  6  GC  6
+   OSD-457:MANDIBULAR BONE      FLT  3  GC  3
+   OSD-457:SPLEEN               FLT  6  GC  6
+   OSD-457:TEMPORAL BONE        FLT  6  GC  6
+   OSD-457:THYMUS               FLT  6  GC  6
+   OSD-457:WHITE ADIPOSE TISSUE FLT  6  GC  6
+   blocks (merged): BROWN ADIPOSE TISSUE=6/6, CEREBRUM=6/6, KIDNEY=3/3, LIVER=6/6, MANDIBULAR BONE=3/3, SPLEEN=6/6, TEMPORAL BONE=6/6, THYMUS=6/6, WHITE ADIPOSE TISSUE=6/6
+   80% rule (best flight n 6): kept ['BROWN ADIPOSE TISSUE', 'CEREBRUM', 'LIVER', 'SPLEEN', 'TEMPORAL BONE', 'THYMUS', 'WHITE ADIPOSE TISSUE']
+   ['BROWN ADIPOSE TISSUE', 'CEREBRUM', 'LIVER', 'SPLEEN', 'TEMPORAL BONE', 'THYMUS', 'WHITE ADIPOSE TISSUE'] -> complete FLT 6 / GC 6
+   ELIGIBLE=True  k=7  w_flight=210  w_delta=210
+   complete FLT: ['MHU3_FL01', 'MHU3_FL02', 'MHU3_FL04', 'MHU3_FL09', 'MHU3_FL11', 'MHU3_FL12']
+   complete GC : ['MHU3_GC01', 'MHU3_GC02', 'MHU3_GC04', 'MHU3_GC09', 'MHU3_GC11', 'MHU3_GC12']
+
+weight shares (flight): {'MHU-3 Nrf2KO': 1.0}
+
+weight shares (delta): {'MHU-3 Nrf2KO': 1.0}
+
+RR-23 vs RR-10 shared source names: [] | prefixes RR-23: ['RR-23'] RR-10: ['RR-10']

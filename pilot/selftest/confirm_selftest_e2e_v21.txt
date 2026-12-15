@@ -1,0 +1,15 @@
+== clean fake design: Step 1 then Step 2 (quick counts)
+  [ok] Step 1 ran; all fake cohorts match their pinned design
+  [ok] critical values logged for 5 pools
+  [ok] Step 1 refuses to overwrite its log
+  [ok] Step 2 ran end to end and printed an outcome
+  [ok] changed counts are tagged NON-REGISTERED
+  [ok] detail file has pooled line, independent pool, equal weights, leave-outs, dependence label
+  [ok] all design checks print before any descriptive output
+  [ok] PRIMARY run refuses to overwrite an existing primary result
+  [ok] a changed count file stops Step 2
+== unmatched count-table column
+  [ok] Step 1 logs one unmatched column name
+  [ok] Step 2 stops on an unmatched column
+  [ok] explicit flag lets it run and is recorded in the tag
+E2E SELFTEST PASSED

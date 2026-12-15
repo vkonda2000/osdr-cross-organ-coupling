@@ -1,0 +1,41 @@
+  OSD-48: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-98: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-99: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-100: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-101: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-102: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-103: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-104: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-105: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-397: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-419: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+RR-1: blocks 4, complete FLT 6 / GC 5 (matches eligibility log)
+  OSD-137: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-161: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-162: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-163: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-194: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-270: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+  OSD-352: RSEM mode; using raw RSEM counts, median-of-ratios + log2 per tissue
+Traceback (most recent call last):
+  File "/mnt/d/Projects/Research/drivendata/data-to-discovery/pilot/confirm.py", line 1014, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/d/Projects/Research/drivendata/data-to-discovery/pilot/confirm.py", line 790, in main
+    ready.append((c, E, cohort_prepare(c, E, a)))
+                        ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/mnt/d/Projects/Research/drivendata/data-to-discovery/pilot/confirm.py", line 587, in cohort_prepare
+    tissues, cov = cv.load_cohort(c["osds"], map_osdr(c, {"FLT"} | set(c["controls"])))
+                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/d/Projects/Research/drivendata/data-to-discovery/pilot/coupling_v6.py", line 175, in load_cohort
+    "batch": (meta.loc[[x for x in cs if x in meta.index], bcol].mode().iloc[0]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/vijay/.cache/uv/archive-v0/VevvckWlM5utqHul/lib/python3.13/site-packages/pandas/core/indexing.py", line 1342, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/vijay/.cache/uv/archive-v0/VevvckWlM5utqHul/lib/python3.13/site-packages/pandas/core/indexing.py", line 2432, in _getitem_axis
+    self._validate_integer(key, axis)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/vijay/.cache/uv/archive-v0/VevvckWlM5utqHul/lib/python3.13/site-packages/pandas/core/indexing.py", line 2365, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds

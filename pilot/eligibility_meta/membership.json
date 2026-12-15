@@ -1,0 +1,502 @@
+{
+ "RR-1": {
+  "OSD-100:EYE": {
+   "block": "EYE",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37",
+    "RR1_GC_M38"
+   ]
+  },
+  "OSD-101:MUSCLE": {
+   "block": "MUSCLE",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37",
+    "RR1_GC_M38"
+   ]
+  },
+  "OSD-102:KIDNEY": {
+   "block": "KIDNEY",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37",
+    "RR1_GC_M38"
+   ]
+  },
+  "OSD-103:MUSCLE": {
+   "block": "MUSCLE",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37",
+    "RR1_GC_M38"
+   ]
+  },
+  "OSD-104:MUSCLE": {
+   "block": "MUSCLE",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37",
+    "RR1_GC_M38"
+   ]
+  },
+  "OSD-105:MUSCLE": {
+   "block": "MUSCLE",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37",
+    "RR1_GC_M38"
+   ]
+  },
+  "OSD-397:EYE": {
+   "block": "EYE",
+   "FLT": [
+    "RR1_FLT_M21",
+    "RR1_FLT_M22",
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M29",
+    "RR1_FLT_M30"
+   ],
+   "GC": [
+    "RR1_GC_M31",
+    "RR1_GC_M32",
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37"
+   ]
+  },
+  "OSD-419:MUSCLE": {
+   "block": "MUSCLE",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37",
+    "RR1_GC_M38",
+    "RR1_GC_M39",
+    "RR1_GC_M40"
+   ]
+  },
+  "OSD-98:ADRENAL": {
+   "block": "ADRENAL",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M24",
+    "RR1_FLT_M25",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28"
+   ],
+   "GC": [
+    "RR1_GC_M33",
+    "RR1_GC_M34",
+    "RR1_GC_M35",
+    "RR1_GC_M36",
+    "RR1_GC_M37"
+   ]
+  },
+  "OSD-99:MUSCLE": {
+   "block": "MUSCLE",
+   "FLT": [
+    "RR1_FLT_M23",
+    "RR1_FLT_M26",
+    "RR1_FLT_M27",
+    "RR1_FLT_M28",
+    "RR1_FLT_M29",
+    "RR1_FLT_M30"
+   ],
+   "GC": [
+    "RR1_GC_M31",
+    "RR1_GC_M32",
+    "RR1_GC_M37",
+    "RR1_GC_M38",
+    "RR1_GC_M39",
+    "RR1_GC_M40"
+   ]
+  }
+ },
+ "RR-3": {
+  "OSD-137:LIVER": {
+   "block": "LIVER",
+   "FLT": [
+    "RR3_FLT_F1",
+    "RR3_FLT_F2",
+    "RR3_FLT_F3",
+    "RR3_FLT_F4",
+    "RR3_FLT_F5",
+    "RR3_FLT_F6"
+   ],
+   "GC": [
+    "RR3_GC_G1",
+    "RR3_GC_G2",
+    "RR3_GC_G3",
+    "RR3_GC_G5",
+    "RR3_GC_G6",
+    "RR3_GC_G7"
+   ]
+  },
+  "OSD-162:EYE": {
+   "block": "EYE",
+   "FLT": [
+    "RR3_FLT_F1",
+    "RR3_FLT_F2",
+    "RR3_FLT_F3",
+    "RR3_FLT_F4",
+    "RR3_FLT_F5"
+   ],
+   "GC": [
+    "RR3_GC_G1",
+    "RR3_GC_G2",
+    "RR3_GC_G4",
+    "RR3_GC_G5",
+    "RR3_GC_G7"
+   ]
+  },
+  "OSD-163:KIDNEY": {
+   "block": "KIDNEY",
+   "FLT": [
+    "RR3_FLT_F2",
+    "RR3_FLT_F3",
+    "RR3_FLT_F4",
+    "RR3_FLT_F5",
+    "RR3_FLT_F6",
+    "RR3_FLT_F7"
+   ],
+   "GC": [
+    "RR3_GC_G1",
+    "RR3_GC_G2",
+    "RR3_GC_G3",
+    "RR3_GC_G4",
+    "RR3_GC_G5",
+    "RR3_GC_G6"
+   ]
+  },
+  "OSD-194:EYE": {
+   "block": "EYE",
+   "FLT": [
+    "RR3_FLT_F10",
+    "RR3_FLT_F6",
+    "RR3_FLT_F7",
+    "RR3_FLT_F8",
+    "RR3_FLT_F9"
+   ],
+   "GC": [
+    "RR3_GC_G10",
+    "RR3_GC_G6",
+    "RR3_GC_G8",
+    "RR3_GC_G9"
+   ]
+  }
+ },
+ "RR-10 WT": {
+  "OSD-462:KIDNEY": {
+   "block": "KIDNEY",
+   "FLT": [
+    "RR-10_FL-01",
+    "RR-10_FL-03",
+    "RR-10_FL-05",
+    "RR-10_FL-07",
+    "RR-10_FL-09",
+    "RR-10_FL-12",
+    "RR-10_FL-14",
+    "RR-10_FL-16",
+    "RR-10_FL-18",
+    "RR-10_FL-20"
+   ],
+   "GC": [
+    "RR-10_GC-01",
+    "RR-10_GC-03",
+    "RR-10_GC-05",
+    "RR-10_GC-07",
+    "RR-10_GC-09",
+    "RR-10_GC-12",
+    "RR-10_GC-14",
+    "RR-10_GC-16",
+    "RR-10_GC-18",
+    "RR-10_GC-20"
+   ]
+  },
+  "OSD-563:BRAIN": {
+   "block": "BRAIN",
+   "FLT": [
+    "RR-10_FL-01",
+    "RR-10_FL-03",
+    "RR-10_FL-05",
+    "RR-10_FL-07",
+    "RR-10_FL-09"
+   ],
+   "GC": [
+    "RR-10_GC-01",
+    "RR-10_GC-03",
+    "RR-10_GC-05",
+    "RR-10_GC-07",
+    "RR-10_GC-09"
+   ]
+  },
+  "OSD-564:BRAIN": {
+   "block": "BRAIN",
+   "FLT": [
+    "RR-10_FL-01",
+    "RR-10_FL-03",
+    "RR-10_FL-05",
+    "RR-10_FL-07",
+    "RR-10_FL-09"
+   ],
+   "GC": [
+    "RR-10_GC-01",
+    "RR-10_GC-03",
+    "RR-10_GC-05",
+    "RR-10_GC-07",
+    "RR-10_GC-09"
+   ]
+  },
+  "OSD-612:BRAIN": {
+   "block": "BRAIN",
+   "FLT": [
+    "RR-10_FL-01",
+    "RR-10_FL-03",
+    "RR-10_FL-05",
+    "RR-10_FL-07",
+    "RR-10_FL-09"
+   ],
+   "GC": [
+    "RR-10_GC-01",
+    "RR-10_GC-03",
+    "RR-10_GC-05",
+    "RR-10_GC-07",
+    "RR-10_GC-09"
+   ]
+  },
+  "OSD-900:LUNG": {
+   "block": "LUNG",
+   "FLT": [
+    "RR-10_FL-01",
+    "RR-10_FL-03",
+    "RR-10_FL-05",
+    "RR-10_FL-07",
+    "RR-10_FL-09"
+   ],
+   "GC": [
+    "RR-10_GC-01",
+    "RR-10_GC-03",
+    "RR-10_GC-05",
+    "RR-10_GC-07",
+    "RR-10_GC-09"
+   ]
+  }
+ },
+ "MHU-3 Nrf2KO": {
+  "OSD-457:BROWN ADIPOSE TISSUE": {
+   "block": "BROWN ADIPOSE TISSUE",
+   "FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ]
+  },
+  "OSD-457:CEREBRUM": {
+   "block": "CEREBRUM",
+   "FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ]
+  },
+  "OSD-457:LIVER": {
+   "block": "LIVER",
+   "FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ]
+  },
+  "OSD-457:SPLEEN": {
+   "block": "SPLEEN",
+   "FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ]
+  },
+  "OSD-457:TEMPORAL BONE": {
+   "block": "TEMPORAL BONE",
+   "FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ]
+  },
+  "OSD-457:THYMUS": {
+   "block": "THYMUS",
+   "FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ]
+  },
+  "OSD-457:WHITE ADIPOSE TISSUE": {
+   "block": "WHITE ADIPOSE TISSUE",
+   "FLT": [
+    "MHU3_FL01",
+    "MHU3_FL02",
+    "MHU3_FL04",
+    "MHU3_FL09",
+    "MHU3_FL11",
+    "MHU3_FL12"
+   ],
+   "GC": [
+    "MHU3_GC01",
+    "MHU3_GC02",
+    "MHU3_GC04",
+    "MHU3_GC09",
+    "MHU3_GC11",
+    "MHU3_GC12"
+   ]
+  }
+ }
+}
